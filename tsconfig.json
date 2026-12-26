@@ -9,7 +9,10 @@
     "noUnusedParameters": true,
     "skipLibCheck": true,
     "isolatedModules": true,
-    "types": []
+    "types": [],
+    "paths": {
+      "@trellis/*": ["./src/*"]
+    }
   },
-  "include": ["src", "tests"]
+  "include": ["src", "tests", "docs"]
 }

@@ -33,7 +33,7 @@ and must never need `!important` to be restyled.
 - **No props for the look**, such as `color`, `dense` or `variant`.
 - **Accessible without styling.** The right element, the keyboard and the ARIA
   attributes are behaviour, so they belong into the component. What the app
-  must add, for example an `aria-label`, stands in the README.
+  must add, for example an `aria-label`, stands in the documentation.
 
 ## Contract
 
@@ -45,13 +45,25 @@ and must never need `!important` to be restyled.
   renaming a file, prop or slot breaks them: say so in the commit message.
 - Put a component here only when a second app can use it.
 
-## Document each component in the README
+## Document each component
+
+Each component has a page in `docs/components/`, and a line in `README.md` and
+in `docs/index.rst`. The page has:
 
 1. What it does, in one or two sentences.
-2. An example that works when copied, without a component library.
-3. Its props, slots and events.
-4. **What the app styles**, and how.
-5. What can surprise an app.
+2. Pictures of its important states.
+3. An example that works when copied, without a component library. It is a file
+   in `docs/examples/`, so it is type-checked, and the pictures show exactly
+   this code. Add the states to `docs/screenshots/take.mjs`.
+4. Its props, slots and events.
+5. **What the app styles**, and how.
+6. What can surprise an app.
+
+After a visible change, run `npm run docs:screenshots` and look at the pictures.
+Invent the content of an example: no names from real apps.
+
+The site uses Sphinx with the theme `michel-albert-sphinx`. Do not add styles to
+it here.
 
 ## Tests
 
